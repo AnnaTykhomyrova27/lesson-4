@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(245, 215, 203);
+    margin: 0px;
+    margin-top: 0px;
+}
+.header{
+    background-image: url('../image/Осінь\ у\ горах2\ \(1920x1080\).jpg');
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 100% 100%;
+    object-fit: cover;
+    box-shadow: 0px 0px 8px #371b1b;
+}
+.all-text{
+    box-sizing: border-box;
+    width: 70vw;
+    min-width: 576px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Oxanium';
+    text-align: justify;
+}
+img{
+    width: 70vw;
+    min-width: 576px;
+    max-width: 1200px; 
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px #371b1b;
+}
+.white-text{
+    color: rgb(246, 239, 231);
+    padding: 10px;
+}
+.p{
+    margin: 10px;
+}
+span{
+    font-weight: 700;
+}
+.black-text{
+    padding-top: 10px;
+}
